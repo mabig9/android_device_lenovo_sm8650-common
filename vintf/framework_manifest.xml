@@ -1,0 +1,8 @@
+<!-- QCC system HAL of the stock 082 system_ext blobs (082 system/etc/vintf/manifest.xml) -->
+<manifest version="1.0" type="framework">
+    <hal format="hidl" max-level="8">
+        <name>vendor.qti.hardware.qccsyshal</name>
+        <transport>hwbinder</transport>
+        <fqname>@1.2::IQccsyshal/qccsyshal</fqname>
+    </hal>
+</manifest>

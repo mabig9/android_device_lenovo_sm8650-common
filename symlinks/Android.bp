@@ -1,0 +1,56 @@
+//
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+// Generated: the symlinks of the stock 082
+// vendor partition that point outside of it.
+
+
+install_symlink {
+    name: "gen082_vendor_firmware_wlan_qca_cld_kiwi_v2_WCNSS_qcom_cfg.ini_symlink",
+    vendor: true,
+    installed_location: "firmware/wlan/qca_cld/kiwi_v2/WCNSS_qcom_cfg.ini",
+    symlink_target: "/vendor/etc/wifi/kiwi_v2/WCNSS_qcom_cfg.ini",
+}
+
+install_symlink {
+    name: "gen082_vendor_firmware_wlan_qca_cld_kiwi_v2_wlan_mac.bin_symlink",
+    vendor: true,
+    installed_location: "firmware/wlan/qca_cld/kiwi_v2/wlan_mac.bin",
+    symlink_target: "/mnt/vendor/persist/kiwi_v2/wlan_mac.bin",
+}
+
+install_symlink {
+    name: "gen082_vendor_firmware_wlan_qca_cld_peach_WCNSS_qcom_cfg.ini_symlink",
+    vendor: true,
+    installed_location: "firmware/wlan/qca_cld/peach/WCNSS_qcom_cfg.ini",
+    symlink_target: "/vendor/etc/wifi/peach/WCNSS_qcom_cfg.ini",
+}
+
+install_symlink {
+    name: "gen082_vendor_firmware_wlan_qca_cld_peach_wlan_mac.bin_symlink",
+    vendor: true,
+    installed_location: "firmware/wlan/qca_cld/peach/wlan_mac.bin",
+    symlink_target: "/mnt/vendor/persist/peach/wlan_mac.bin",
+}
+
+install_symlink {
+    name: "gen082_vendor_firmware_wlan_qca_cld_qca6750_WCNSS_qcom_cfg.ini_symlink",
+    vendor: true,
+    installed_location: "firmware/wlan/qca_cld/qca6750/WCNSS_qcom_cfg.ini",
+    symlink_target: "/vendor/etc/wifi/qca6750/WCNSS_qcom_cfg.ini",
+}
+
+install_symlink {
+    name: "gen082_vendor_firmware_wlan_qca_cld_qca6750_wlan_mac.bin_symlink",
+    vendor: true,
+    installed_location: "firmware/wlan/qca_cld/qca6750/wlan_mac.bin",
+    symlink_target: "/mnt/vendor/persist/qca6750/wlan_mac.bin",
+}
+
+install_symlink {
+    name: "gen082_vendor_firmware_wlanmdsp.otaupdate_symlink",
+    vendor: true,
+    installed_location: "firmware/wlanmdsp.otaupdate",
+    symlink_target: "/data/vendor/firmware/wlanmdsp.mbn",
+}
